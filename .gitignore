@@ -1,0 +1,68 @@
+# Binaries
+
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build output
+
+/bin/
+/build/
+/dist/
+
+# Go build cache
+
+*.test
+*.out
+*.coverprofile
+
+# Dependency directories (rare, but sometimes used)
+
+vendor/
+
+# Go workspace file
+
+go.work
+
+# IDE / Editor files
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Environment variables (IMPORTANT for APIs)
+
+.env
+.env.local
+.env.*.local
+
+# Coverage reports
+
+coverage/
+htmlcov/
+
+# Temporary files
+
+tmp/
+temp/
+
+# Docker (optional)
+
+docker-compose.override.yml
+
+# Misc
+
+*.bak
+*.tmp
